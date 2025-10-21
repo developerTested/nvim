@@ -25,6 +25,7 @@ return {
   -- File Explorer
   {
     "nvim-tree/nvim-tree.lua",
+    lazy = false,
     cmd = { "NvimTreeToggle", "NvimTreeFocus" },
     opts = {},
     config = function()
@@ -101,6 +102,5 @@ return {
       return require "plugins.configs.blink"
     end,
   },
-
 
 }
